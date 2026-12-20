@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Math.Problem",
+  "solution_module": "Math.Proposed",
+  "theorem_names": [
+    "fromDelta_eq",
+    "fromBot_zero_left",
+    "depend_e1_e3"
+  ],
+  "definition_names": [
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

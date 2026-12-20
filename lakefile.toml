@@ -1,0 +1,12 @@
+name = "comparator-bug"
+version = "0.1.0"
+defaultTargets = ["Math.Proposed"]
+
+[[lean_lib]]
+name = "Math"
+root = "Proposed"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
